@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Gerador de Currículos</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="script.js"></script>
+</head>
+
+<body>
+  <div class="container">
+    <h1>Gerador de Currículos</h1>
+    <form action="gerar_curriculo.php" method="POST">
+      <h2>Dados Pessoais</h2>
+      <input type="text" name="nome" placeholder="Nome completo" required>
+      <input type="email" name="email" placeholder="E-mail" required>
+      <input type="text" name="telefone" placeholder="Telefone" required>
+      <input type="text" name="endereco" placeholder="Endereço completo" required>
+      <h2>Formação Acadêmica</h2>
+      <div id="formacoes">
+        <input type="text" name="formacao[]" placeholder="Curso / Instituição" required>
+      </div>
+      <button type="button" id="addFormacao">+ Adicionar Formação</button>
+      <h2>Experiência Profissional</h2>
+      <div id="experiencias">
+        <input type="text" name="experiencia[]" placeholder="Empresa / Cargo / Período" required>
+      </div>
+      <button type="button" id="addExperiencia">+ Adicionar Experiência</button>
+      <h2>Habilidades</h2>
+      <div id="habilidades">
+        <input type="text" name="habilidade[]" placeholder="Ex: Comunicação, HTML, Excel">
+      </div>
+      <button type="button" id="addHabilidade">+ Adicionar Habilidade</button>
+      <br><br>
+      <button type="submit" class="btn-enviar">Gerar Currículo</button>
+    </form>
+  </div>
+</body>
+
+</html>
